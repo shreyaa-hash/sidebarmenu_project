@@ -1,5 +1,11 @@
 # Responsive Sidebar Menu
 
+<p align="center">
+  <strong>🧪 Local Project — no public demo currently configured</strong>
+  &nbsp;•&nbsp;
+  <a href="https://github.com/shreyaa-hash/sidebarmenu_project"><strong>💻 Source Code</strong></a>
+</p>
+
 A small front-end practice project that demonstrates a slide-in sidebar menu using HTML and CSS. The menu opens and closes through a checkbox-based toggle, with hover effects, icons, and a full-screen background image.
 
 ## Features
